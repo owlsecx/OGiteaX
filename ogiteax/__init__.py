@@ -5,11 +5,11 @@
 #
 #   Author  : khaled.s.haddad
 #   Website : owlsec.org
-#   Version : 1.0.0  — Professional Edition
+#   Version : 1.0  — Professional Edition
 #   License : MIT
 #   Python  : 3.8+
 #
-#   Changelog v1.0.0
+#   Changelog v1.0
 #   ─────────────────────────────────────────────────────────
 #   [NEW]  go-ini app.ini parser + GITEA__/FORGEJO__ env overrides
 #          (docker-compose, systemd Environment=, __FILE secrets)

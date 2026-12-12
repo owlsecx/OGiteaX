@@ -13,7 +13,7 @@ app.ini · GITEA__/FORGEJO__ env · systemd & docker-compose · act_runner · bu
 </p>
 
 <p align="center">
-  <a href="https://github.com/owlsecx/OGiteaX/releases/tag/v1.0.0"><b>⬇️ Download v1.0.0</b></a> ·
+  <a href="https://github.com/owlsecx/OGiteaX/releases/tag/v1.0"><b>⬇️ Download v1.0</b></a> ·
   <a href="https://owlsec.org"><b>owlsec.org</b></a>
 </p>
 
@@ -92,7 +92,7 @@ SARIF file I can gate CI on. That is OGiteaX.
 ## 📥 Install / Download
 
 **Prebuilt Linux x86-64 binary** — download `OGiteaX` from the
-[v1.0.0 release](https://github.com/owlsecx/OGiteaX/releases/tag/v1.0.0):
+[v1.0 release](https://github.com/owlsecx/OGiteaX/releases/tag/v1.0):
 
 ```bash
 chmod +x OGiteaX

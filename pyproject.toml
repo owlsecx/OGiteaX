@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ogiteax"
-version = "1.0.0"
+version = "1.0"
 description = "Gitea / Forgejo configuration security auditor: app.ini, GITEA__/FORGEJO__ env, systemd & docker-compose, act_runner, built-in SSH and fronting NGINX — 105 rules with CWE/ATT&CK and TXT/MD/JSON/CSV/SARIF reports"
 readme = "README.md"
 requires-python = ">=3.8"
