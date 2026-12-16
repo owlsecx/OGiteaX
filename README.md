@@ -19,8 +19,7 @@ app.ini · GITEA__/FORGEJO__ env · systemd & docker-compose · act_runner · bu
 
 ---
 
-> ⚠️ **AUTHORISED TESTING ONLY** — Use OGiteaX only against systems you own or
-> have explicit written permission to audit. Unauthorised use is illegal.
+> ⚠️ **AUTHORISED USE ONLY** — Use OGiteaX only against systems you own or have explicit written permission to audit. Unauthorised use is illegal.
 
 ---
 
